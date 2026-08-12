@@ -1,0 +1,13 @@
+/workspaces/nova-app/build/linux/x64/debug/bundle/nova_app
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/icudtl.dat
+/workspaces/nova-app/build/linux/x64/debug/bundle/lib/libflutter_linux_gtk.so
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/AssetManifest.bin
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/NOTICES.Z
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/kernel_blob.bin
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/version.json
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/shaders/stretch_effect.frag
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/shaders/ink_sparkle.frag
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/NativeAssetsManifest.json
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/fonts/MaterialIcons-Regular.otf
+/workspaces/nova-app/build/linux/x64/debug/bundle/data/flutter_assets/FontManifest.json
